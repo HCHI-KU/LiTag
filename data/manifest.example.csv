@@ -1,0 +1,4 @@
+sample_id,image_path,distance_m,angle_deg,lighting,blur
+sample_001,data/raw/sample_001.jpg,1,0,normal,false
+sample_002,data/raw/sample_002.jpg,2,30,backlight,false
+sample_003,data/raw/sample_003.jpg,4,45,lowlight,true

@@ -1,0 +1,4 @@
+.tmp_ppt/
+__pycache__/
+*.pyc
+runs/
